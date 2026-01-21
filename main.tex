@@ -1,0 +1,241 @@
+\documentclass[9pt]{article}
+
+% ===== Shared settings =====
+\usepackage[letterpaper,margin=0.7in]{geometry}
+\renewcommand\normalsize{%
+  \fontsize{13}{15}\selectfont
+}
+\usepackage{parskip,microtype,booktabs,enumitem,graphicx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{titlesec}
+\usepackage{iftex}
+\usepackage{wrapfig}
+
+\ifPDFTeX
+  \usepackage[sfdefault]{carlito}
+\else
+  \usepackage{fontspec}
+  \setmainfont{Georgia}
+\fi
+\usepackage{fancyhdr,lastpage}
+\usepackage{hyperref}
+\hypersetup{colorlinks=false,pdfborder={0 0 0}}
+
+% ===== Colors =====
+\definecolor{DeepBlue}{RGB}{0,40,90}
+\definecolor{AccentGray}{gray}{0.25}
+
+% ===== Headings =====
+\titleformat{\section}{\Large\bfseries\color{DeepBlue}\raggedright}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{DeepBlue}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0.8em}{0.4em}
+\titlespacing*{\subsection}{0pt}{0.5em}{0.25em}
+
+% ===== List spacing =====
+\setlist[itemize]{itemsep=0.25em, topsep=0.25em}
+
+% ===== Title macro =====
+\newcommand{\StudyTitle}[1]{%
+  {\LARGE\bfseries\color{DeepBlue} #1}\par\vspace{0.4em}\hrule\vspace{1em}
+}
+
+% ===== Footer =====
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+
+\StudyTitle{Chapter 2 (Part 2) — Properties of Water, pH, and Buffers}
+Lecture Review \& Study Guide · BIO 150 · Spring 2026 · Justin N. Howard
+
+\noindent\textbf{Lecture Focus:}  
+How water’s polarity and hydrogen bonding give rise to emergent properties essential for life, including temperature regulation, solvent behavior, pH stability, and biological buffering systems.
+
+\noindent\textbf{Key Terms:}  
+water; polarity; partial charge; hydrogen bond; cohesion; adhesion; surface tension; capillary action; specific heat; heat of vaporization; evaporative cooling; density anomaly of ice; solvent; solute; hydrophilic; hydrophobic; acid; base; pH; hydrogen ion; hydroxide ion; logarithmic scale; buffer; buffering range; dynamic equilibrium; carbonic acid–bicarbonate buffer.
+
+
+% =====================================================
+\section*{2.6 Water: The Molecular Basis of Life}
+% =====================================================
+
+Water is the most abundant molecule in living organisms and the medium in which nearly all biological chemistry occurs. Its importance arises not from its size or simplicity, but from its \textbf{polarity} and \textbf{ability to form hydrogen bonds}.
+
+\subsection*{Polarity and Molecular Geometry}
+
+\begin{wrapfigure}{r}{0.28\linewidth}
+  \vspace{-0.5em}
+  \fbox{\includegraphics[width=0.9\linewidth]{water_molecule.png}}
+  \vspace{-0.5em}
+\end{wrapfigure}
+
+Water is a polar molecule because oxygen attracts shared electrons more strongly than hydrogen. Combined with the molecule’s bent geometry, this unequal electron distribution creates partial charges.
+
+\begin{itemize}
+  \item Oxygen carries a partial negative charge (\(\delta^-\)).
+  \item Hydrogen atoms carry partial positive charges (\(\delta^+\)).
+\end{itemize}
+
+This polarity allows water molecules to interact strongly with one another and with other polar substances.
+
+
+\subsection*{Hydrogen Bonds}
+
+Hydrogen bonds form between the partial charges of adjacent water molecules. Although each bond is weak individually, their collective effect is profound.
+
+
+\textbf{Hydrogen bonds are constantly breaking and reforming. Life depends on this flexibility, not rigidity.}
+
+
+
+
+% =====================================================
+\section*{2.7 Emergent Properties of Water}
+% =====================================================
+
+The behavior of water at larger scales emerges from the collective action of hydrogen bonds.
+
+\subsection*{Cohesion and Adhesion}
+
+\textbf{Cohesion} refers to attraction between water molecules, while \textbf{adhesion} describes attraction between water and other polar surfaces. Together, these properties explain surface tension and capillary action.
+\newpage
+\subsection*{Temperature Moderation}
+
+Water resists temperature change because hydrogen bonds absorb energy when breaking and release energy when forming. This high specific heat stabilizes internal body temperatures and moderates environmental conditions.
+
+\subsection*{Density of Ice}
+
+Unlike most substances, solid water is less dense than liquid water. As ice forms, hydrogen bonds lock water molecules into an open lattice.
+
+\begin{itemize}
+  \item Ice floats and insulates water below.
+  \item Aquatic ecosystems remain viable in winter.
+\end{itemize}
+
+\subsection*{Water as a Solvent}
+
+Water dissolves ionic and polar substances by surrounding charged regions and separating them into solution. This property allows nutrients, gases, and wastes to be transported within organisms.
+
+
+
+% =====================================================
+\section*{2.8 Acids, Bases, and the pH Scale}
+% =====================================================
+
+The pH scale measures hydrogen ion concentration and reflects the balance between \(\mathrm{H^+}\) and \(\mathrm{OH^-}\) ions in water.
+\smallskip
+\begin{center}
+\fbox{\includegraphics[width=0.75\linewidth]{ph_scale.jpg}}
+
+\small\textit{Figure: The logarithmic pH scale showing hydrogen ion concentration and common solutions.}
+\end{center}
+
+\bigskip
+
+\textbf{Because the scale is logarithmic, each whole-number change represents a tenfold difference in hydrogen ion concentration.}
+
+\subsection*{Acids and Bases in Water: What Actually Happens}
+
+When acids and bases enter water, they do not remain intact as simple molecules. Instead, they interact directly with water molecules, altering the balance between hydrogen ions (\(\mathrm{H^+}\)) and hydroxide ions (\(\mathrm{OH^-}\)).
+\hrule
+\textbf{A Strong Acid in Water: Hydrochloric Acid (HCl)} - Hydrochloric acid dissociates completely in water.
+
+\[
+\mathrm{HCl + H_2O \rightarrow H_3O^+ + Cl^-}
+\]
+
+In this reaction HCl \textbf{donates a proton} to water. Water becomes hydronium (\(\mathrm{H_3O^+}\)). The chloride ion (\(\mathrm{Cl^-}\)) remains in solution as a spectator ion.
+
+
+\textit{HCl is the acid because it donates a proton; water acts as the base by accepting that proton.}
+
+
+\hrule
+\smallskip
+\textbf{A Strong Base in Water: Sodium Hydroxide (NaOH)} - Sodium hydroxide dissociates completely in water.
+
+\[
+\mathrm{NaOH \rightarrow Na^+ + OH^-}
+\]
+
+In this case Hydroxide ions (\(\mathrm{OH^-}\)) directly increase basicity. Sodium ions (\(\mathrm{Na^+}\)) do not participate in acid–base chemistry.
+
+
+\textit{Bases reduce hydrogen ion concentration either by accepting protons or by increasing hydroxide ions that bind \(\mathrm{H^+}\).}
+\smallskip
+\hrule
+\bigskip
+
+\subsection*{Conjugate Acids and Bases (Terminology)}
+
+Whenever an acid donates a proton, it becomes a \textbf{conjugate base}.  
+Whenever a base accepts a proton, it becomes a \textbf{conjugate acid}.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{2.4in}p{3.4in}@{}}
+\toprule
+\textbf{Original Substance} & \textbf{After Proton Transfer} \\
+\midrule
+Acid & Conjugate base \\
+Base & Conjugate acid \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+
+
+
+
+
+
+
+\newpage
+% =====================================================
+\section*{2.9 Buffers and pH Regulation}
+% =====================================================
+
+Biological systems cannot tolerate large pH fluctuations. Buffers help resist rapid changes by temporarily binding or releasing hydrogen ions.
+
+\subsection*{How Buffers Work}
+\bigskip 
+Buffers function through reversible reactions that absorb excess \(\mathrm{H^+}\) or counteract added base.
+\bigskip 
+\begin{center}
+\fbox{\includegraphics[width=0.75\linewidth]{enzymes_buffering_graph.jpg}}
+
+\small\textit{Figure: Buffered solutions show reduced pH change across a defined buffering range.}
+\end{center}
+\bigskip 
+Without a buffer, small additions of acid or base cause dramatic pH shifts.
+
+\subsection*{Dynamic Equilibrium}
+
+Buffers do not hold pH at a fixed value. Instead, all buffer components exist simultaneously and continuously interconvert.
+
+\bigskip 
+
+\textbf{Nothing in a buffer system stops reacting. The system stays stable because reactions are balanced, not frozen.}
+
+
+\subsection*{The Carbonic Acid–Bicarbonate Buffer System}
+
+\[
+\mathrm{CO_2 + H_2O \leftrightarrow H_2CO_3 \leftrightarrow HCO_3^- + H^+}
+\]
+
+This system stabilizes blood pH by linking respiration, metabolism, and chemical equilibrium.
+
+\begin{itemize}
+  \item Increased CO\(_2\) raises acidity.
+  \item Breathing rate adjusts CO\(_2\) levels.
+  \item Buffers provide time for compensation.
+\end{itemize}
+
+\textbf{Holding your breath works briefly because buffers delay pH change (but only temporarily).}
+
+
+\end{document}
